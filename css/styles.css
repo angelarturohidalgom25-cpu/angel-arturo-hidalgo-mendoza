@@ -1,0 +1,451 @@
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.bg-sports-dark {
+    background-color: #f4f6f9; 
+}
+
+
+.custom-sports-nav {
+    background-color: #0f172a !important; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #10b981 !important; 
+}
+
+.custom-sports-nav .nav-link {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #94a3b8 !important;
+    transition: color 0.3s ease;
+}
+
+.custom-sports-nav .nav-link:hover, 
+.custom-sports-nav .active-sports-link {
+    color: #ffffff !important;
+}
+
+.btn-nav-anuncios {
+    background-color: rgba(16, 185, 129, 0.1);
+    border: 1px solid #10b981;
+    border-radius: 8px;
+    color: #10b981 !important;
+}
+
+.btn-nav-anuncios:hover {
+    background-color: #10b981 !important;
+    color: #ffffff !important;
+}
+
+
+.hero-sports {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    min-height: 40vh;
+    color: white;
+}
+
+.badge-edition {
+    display: inline-block;
+    background-color: #10b981;
+    color: #0f172a;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.main-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.main-subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    max-width: 700px;
+    color: #94a3b8;
+}
+
+.spacer-line {
+    width: 50px;
+    height: 4px;
+    background-color: #10b981;
+    margin-top: 20px;
+    border-radius: 2px;
+}
+
+
+.sports-card {
+    background-color: #ffffff;
+    border-radius: 16px !important;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease !important;
+}
+
+.sports-card:hover {
+    transform: translateY(-10px) !important;
+    box-shadow: 0 20px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.card-sports-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 1.25rem;
+}
+
+.btn-sports {
+    background-color: #0f172a;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border-radius: 8px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-sports:hover {
+    background-color: #10b981;
+    color: #0f172a;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}
+
+
+
+.groups-sports-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-bottom: 2px solid #10b981;
+}
+
+.search-sports-input {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #ffffff !important;
+    border-radius: 12px;
+    padding: 12px 20px;
+    font-family: 'Roboto', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.search-sports-input:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.2) !important;
+}
+
+.search-sports-input::placeholder {
+    color: #64748b;
+}
+
+.card-group-sports {
+    background-color: #ffffff;
+    border-radius: 14px !important;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.card-group-sports:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05) !important;
+}
+
+.card-header-sports {
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    padding: 12px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #10b981;
+}
+
+.sports-list .list-group-item {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    color: #334155;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.sports-list .list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* ===================================================
+   DISEÑO DE ESTADIOS (PROYECTO ANGEL 2026)
+   =================================================== */
+.stadiums-sports-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-bottom: 2px solid #10b981;
+}
+
+/* Botones de Filtro Deportivos */
+.btn-stadium-filter {
+    background-color: transparent;
+    border: 1px solid #334155;
+    color: #94a3b8;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 8px 22px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn-stadium-filter:hover, .btn-stadium-filter.active {
+    background-color: #10b981;
+    color: #0f172a;
+    border-color: #10b981;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+/* Tarjeta del Estadio */
+.card-stadium {
+    background-color: #ffffff;
+    border-radius: 16px !important;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.card-stadium:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 15px 25px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Ajuste de Imágenes */
+.stadium-img-wrap {
+    position: relative;
+    height: 200px;
+    background-color: #e2e8f0;
+    overflow: hidden;
+}
+
+.stadium-sports-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-stadium:hover .stadium-sports-img {
+    transform: scale(1.06); /* Efecto zoom refinado */
+}
+
+/* Etiquetas de Países */
+.stadium-country-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    padding: 4px 12px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+}
+
+.bg-mexico { background-color: #046A38; } /* Verde bandera */
+.bg-usa { background-color: #0A2342; }    /* Azul marino americano */
+.bg-canada { background-color: #DA291C; } /* Rojo maple */
+
+/* Tipografía de la Tarjeta */
+.stadium-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.stadium-city {
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.stadium-desc {
+    line-height: 1.5;
+}
+
+
+.top-sports-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-bottom: 2px solid #10b981;
+}
+
+.card-player {
+    background-color: #ffffff;
+    border-radius: 16px !important;
+    overflow: hidden;
+    transition: all 0.3s ease !important;
+}
+
+.card-player:hover {
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.1) !important;
+}
+
+.player-img-wrap {
+    position: relative;
+    height: 260px;
+    background-color: #cbd5e1;
+    overflow: hidden;
+}
+
+.player-sports-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.player-number-badge {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background-color: #0f172a;
+    color: #10b981;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.2rem;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1px solid #10b981;
+}
+
+.player-position {
+    display: inline-block;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #10b981;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.player-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 1.4rem;
+    margin-bottom: 2px;
+}
+
+.player-country {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.btn-outline-sports {
+    background-color: transparent;
+    border: 1px solid #0f172a;
+    color: #0f172a;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    border-radius: 8px;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-sports:hover {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+.player-stats-box {
+    background-color: #f8fafc;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+/* ===================================================
+   DISEÑO DE ANUNCIOS Y FORMULARIO (PROYECTO ANGEL 2026)
+   =================================================== */
+.anuncios-sports-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border-bottom: 2px solid #10b981;
+}
+
+.section-sports-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* Tarjetas de Anuncio */
+.alert-sports-card {
+    background-color: #ffffff;
+    border-left: 5px solid #0f172a;
+    border-radius: 4px 12px 12px 4px;
+}
+
+.alert-sports-card h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 1.15rem;
+    margin-top: 5px;
+}
+
+/* Contenedor de Formulario */
+.card-form-sports {
+    background-color: #ffffff;
+    border-radius: 16px !important;
+}
+
+.form-sports-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.sports-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: #475569;
+    text-transform: uppercase;
+}
+
+/* Inputs del Formulario */
+.form-sports-input {
+    background-color: #f8fafc !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+}
+
+.form-sports-input:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.15) !important;
+}
+
+/* Alerta de éxito personalizada */
+.alert-success-sports {
+    background-color: rgba(16, 185, 129, 0.1);
+    border: 1px solid #10b981;
+    color: #065f46;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
